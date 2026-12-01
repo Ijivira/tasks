@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="bitwise sorting.vcxproj" Id="8b0f5cc6-d2a6-40ee-9855-a2f7008c9cf1" />
+</Solution>
