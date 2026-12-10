@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BooleanMatrix.vcxproj" Id="5596c232-cc97-454a-934a-f144c3680e26" />
+</Solution>
