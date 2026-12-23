@@ -26,6 +26,13 @@ void CharacterSet::outputToConsole() const
     }
     std::cout << "}" << std::endl;
 }
+
+CharacterSet& CharacterSet::inputFromConsole()
+{
+    std::cin >> *this;
+    return *this;
+}
+
 std::istream& operator>>(std::istream& inputStream, CharacterSet& Set)
 {
     std::string str;

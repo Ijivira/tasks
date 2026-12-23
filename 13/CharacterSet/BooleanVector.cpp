@@ -93,6 +93,12 @@ void BooleanVector::outputToConsole() const
     std::cout << "}"<< std::endl;
 }
 
+BooleanVector& BooleanVector::inputFromConsole()
+{
+    std::cin >> *this;
+    return *this;
+}
+
 // длина(количество бит) вектора;
 uint32_t BooleanVector::getBitsCount() const
 {

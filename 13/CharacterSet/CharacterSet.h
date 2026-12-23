@@ -13,6 +13,7 @@ public:
     ~CharacterSet()=default;
 
     // ввод / вывод в консоль(потоковый, а также динамически полиморфный);
+    CharacterSet& inputFromConsole();
     void outputToConsole() const;
 
     // проверка наличия элемента в множестве;

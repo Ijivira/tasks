@@ -24,6 +24,7 @@ public:
 
     //вывод в консоль
     virtual void outputToConsole() const;
+    virtual BooleanVector& inputFromConsole();
 
     // длина(количество бит) вектора;
     uint32_t getBitsCount() const;
@@ -51,9 +52,6 @@ public:
     // получение компоненты[]
     bool operator[](const uint32_t bitIndex) const;
     BitReference operator[](const uint32_t bitIndex);
-
-    // перегрузка +
-    BooleanVector operator + (const int Bit);
 
     // побитовое умножение(&, &=);
     BooleanVector& operator &=(const BooleanVector& other);

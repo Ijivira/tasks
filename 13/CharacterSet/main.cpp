@@ -27,6 +27,7 @@ int main()
     testSet4.outputToConsole();
     std::cout << std::endl;
     std::cout << testSet4.getCardinality() << std::endl;
+
     std::cout << testSet5 << std::endl;
     testSet5.outputToConsole();
 
@@ -72,9 +73,12 @@ int main()
     testSet1 = "abcdefg";
     std::cout << testSet1 << std::endl;
 
-    BooleanVector *Vector;
+    BooleanVector *ptrVector;
     CharacterSet* pSet2;
     pSet2 = &testSet2;
-    Vector = pSet2;
-    Vector->outputToConsole();
+    ptrVector = pSet2;
+
+    ptrVector->outputToConsole();
+    ptrVector->inputFromConsole();
+    ptrVector->outputToConsole();
 }
